@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Material de la asignatura que no es nuestro o es de uso interno
+Practica_4-5_AyC_2025-26.pdf
+src/minutas/
+src/informe/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,68 @@
+{
+    "capacidad_camion": 12,
+    "grafo": {
+        "num_nodos": 6,
+        "adyacencia": {
+            "0": {
+                "1": 8.0,
+                "3": 6.0
+            },
+            "1": {
+                "0": 8.0,
+                "2": 5.0,
+                "4": 9.0
+            },
+            "2": {
+                "1": 5.0,
+                "3": 4.0,
+                "5": 7.0
+            },
+            "3": {
+                "0": 6.0,
+                "2": 4.0,
+                "4": 3.0
+            },
+            "4": {
+                "1": 9.0,
+                "3": 3.0,
+                "5": 6.0
+            },
+            "5": {
+                "2": 7.0,
+                "4": 6.0
+            }
+        }
+    },
+    "pedidos": [
+        {
+            "id": 1,
+            "peso": 3,
+            "beneficio": 150,
+            "nodo_destino": 1
+        },
+        {
+            "id": 2,
+            "peso": 2,
+            "beneficio": 80,
+            "nodo_destino": 2
+        },
+        {
+            "id": 3,
+            "peso": 4,
+            "beneficio": 200,
+            "nodo_destino": 3
+        },
+        {
+            "id": 4,
+            "peso": 2,
+            "beneficio": 100,
+            "nodo_destino": 4
+        },
+        {
+            "id": 5,
+            "peso": 3,
+            "beneficio": 120,
+            "nodo_destino": 5
+        }
+    ]
+}
